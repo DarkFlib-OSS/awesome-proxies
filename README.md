@@ -64,6 +64,7 @@ NordVPN | https://nordvpn.com/ | |
 BuyProxies 24/7 | https://buyproxies247.com/ | |
 HideIP | https://hideip.me/en/proxy/socks5list | |
 Prem Proxies | https://premproxy.com/list/ | |
+FlashIP | https://www.flaship.com/ | | Static residential, static datacenter, dynamic residential and dynamic mobile proxies; 90M+ real exclusive IPs, 195+ countries and regions, 99.9% uptime
 
 
 
